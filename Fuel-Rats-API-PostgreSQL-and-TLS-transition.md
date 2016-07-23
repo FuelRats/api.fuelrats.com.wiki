@@ -23,6 +23,7 @@ The following changes has been made to the /rats/ endpoint and model.
 * The **drilled** field has been moved to the *User* model
 * The **data** field is now stored as binary JSON, this means it enforces that the data inserted is valid JSON, as before it accepted any value.    
 * The **lastModified** field has been renamed to **updatedAt**.  
+* The **archived** field has been removed, this was used in the transition from the old paperwork and is no longer necessary.  
 * The **gamertag** field has been removed, the rat name is now stored in **CMDRname** regardless of platform (Why was this a thing, Trezy?).  
 
 ## Rescues.
@@ -31,6 +32,7 @@ The following changes has been made to the /rescues/ endpoint and model.
 * The **_id** field has been replaced with **id**
 * The **data** field is now stored as binary JSON, this means it enforces that the data inserted is valid JSON, as before it accepted any value.  
 * The **lastModified** field has been renamed to **updatedAt**.   
+* The **archived** field has been removed, this was used in the transition from the old paperwork and is no longer necessary. 
 
 ## Users.
 The following changes has been made to the /users/ endpoint and model.   
