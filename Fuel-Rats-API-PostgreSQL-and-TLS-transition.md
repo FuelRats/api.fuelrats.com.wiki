@@ -32,7 +32,8 @@ The following changes has been made to the /rescues/ endpoint and model.
 * The **_id** field has been replaced with **id**
 * The **data** field is now stored as binary JSON, this means it enforces that the data inserted is valid JSON, as before it accepted any value.  
 * The **lastModified** field has been renamed to **updatedAt**.   
-* The **archived** field has been removed, this was used in the transition from the old paperwork and is no longer necessary. 
+* The **archived** field has been removed, this was used in the transition from the old paperwork and is no longer necessary.   
+* The rescues array and all the rescues related fields has been removed, this was only a thing because MongoDB could not do joins.
 
 ## Users.
 The following changes has been made to the /users/ endpoint and model.   
