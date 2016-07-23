@@ -1,5 +1,3 @@
-# Fuel Rats API PostgreSQL and TLS transition.   
-    
 To improve performance, reliability, and my sanity, the decission has been made to transition the API completely from MongoDB to PostgresSQL. Since this is a move from a document based to a relations based database system, things work quite differently.   
    
 However backwards compatibility measures have been put in place to ensure that things (mostly) stay the same.   
