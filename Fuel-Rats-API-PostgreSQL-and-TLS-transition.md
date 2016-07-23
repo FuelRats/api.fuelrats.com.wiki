@@ -25,6 +25,7 @@ The following changes has been made to the /rats/ endpoint and model.
 * The **lastModified** field has been renamed to **updatedAt**.  
 * The **archived** field has been removed, this was used in the transition from the old paperwork and is no longer necessary.  
 * The **gamertag** field has been removed, the rat name is now stored in **CMDRname** regardless of platform (Why was this a thing, Trezy?).  
+* The rescues array and all the rescues related fields has been removed, this was only a thing because MongoDB could not do joins.
 
 ## Rescues.
 The following changes has been made to the /rescues/ endpoint and model.
@@ -33,7 +34,6 @@ The following changes has been made to the /rescues/ endpoint and model.
 * The **data** field is now stored as binary JSON, this means it enforces that the data inserted is valid JSON, as before it accepted any value.  
 * The **lastModified** field has been renamed to **updatedAt**.   
 * The **archived** field has been removed, this was used in the transition from the old paperwork and is no longer necessary.   
-* The rescues array and all the rescues related fields has been removed, this was only a thing because MongoDB could not do joins.
 
 ## Users.
 The following changes has been made to the /users/ endpoint and model.   
