@@ -12,7 +12,7 @@ make sure to save the id and secret key you get back as the secret key is NOT re
 **Method:** /POST    
    
 You need to HTTP basic auth to this endpoint with your client id as the username and your client secret as the password,
-this is why the login needs to be done server side as *someone could impersonate fuelrats.com if they found the secret key in client side js*   
+this is why the login needs to be done server side as **someone could impersonate fuelrats.com if they found the secret key in client side js**   
    
 in the body of the request you need the following details
 ``
