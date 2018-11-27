@@ -49,7 +49,7 @@ These examples are functionally equivalent, but decorators makes things much eas
 Our decorator can take arguments by returning a function.
 
 ```javascript
-function allTheChocolates (target) {
+function chocolates (target) {
   return function (...chocolates) {
     chocolates.forEach(console.log)
   }
@@ -66,10 +66,10 @@ If you allow arguments by returning a function you must always invoke the decora
 **BUT!**
 Decorators are even more powerful, because they give us some reflection objects to play with.
 
-A decorator is passed 3 arguments.
-target: The function you are wrapping
-name: The name of the function you are wrapping
-descriptor: A [property descriptor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty)
+A decorator is passed 3 arguments.  
+* target: The function you are wrapping. 
+* name: The name of the function you are wrapping. 
+* descriptor: A [property descriptor](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty). 
 
 There is no magic going on here. In a regular wrapping function you could have gotten the same using `Object.getOwnPropertyDescriptors` but decorator's just makes it super convenient. Let's try to use it in an example.
 
