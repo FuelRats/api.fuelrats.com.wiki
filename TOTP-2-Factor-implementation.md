@@ -4,7 +4,8 @@
 
 ### GET /users/:id/authenticator. 
 This request will generate a TOTP secret key as well as a totp:// URL that can be encoded as a QR code to be displayed by the user-agent.
-* (The user agent should also display the secret key by itself for users who for whatever reason can not utilise the QR code).
+* (The user agent should also display the secret key by itself for users who for whatever reason can not utilise the QR code).  
+
 This generation could technically happen on the user agent, but this endpoint is provided as a convenience.  
 
 **Response Body**:  
